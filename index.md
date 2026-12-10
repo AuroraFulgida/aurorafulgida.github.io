@@ -7,7 +7,7 @@
 
 ## 精选文章
 
-## 友情链接
+## 推荐链接
 
 [**中華民國教育部重編國語辭典修訂本**](https://dict.revised.moe.edu.tw/search.jsp?md=1)
 
