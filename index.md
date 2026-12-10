@@ -18,4 +18,4 @@
 
 [**日本古典总目**](https://miko.org/~uraki/kuon/furu/furu_index1.htm)
 
-[**天主教在线资料库**](https://dl.ziliaozhan.win/)
+[**天主教在线资料库/书籍/哲学**](https://dl.ziliaozhan.win/?dir=%E4%B9%A6%E7%B1%8D/pdf/%E5%93%B2%E5%AD%A6)
