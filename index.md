@@ -1,6 +1,7 @@
 # 主页 Homepage
 
-## [**西方哲学史笔记**](Philosophy/)
+
+## [<font color=red> **西方哲学史笔记**](Philosophy/)
 
 ## [**时评政论**](Politics/)
 
