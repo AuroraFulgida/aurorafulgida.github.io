@@ -1,12 +1,13 @@
 # 主页 Homepage
 
   
-## [**<font color=blue>西方哲学史笔记<font color=blue>**](Philosophy/)
 
-## [**<font color=blue>时评政论<font color=blue>**](Politics/)
+## [<strong><span style="color: blue;">西方哲学史笔记</span></strong>](Philosophy/)
 
-## [**<font color=blue>ACG评论<font color=blue>**](null/)
+## [<strong><span style="color: blue;">时评政论</span></strong>](Politics/)
+
+## [<strong><span style="color: blue;">ACG评论</span></strong>](ACG/)
 
 ## 精选文章
 
-## [**<font color=blue>推荐链接<font color=blue>**](Links/)
+## [<strong><span style="color: blue;">推荐链接</span></strong>](Links/)
