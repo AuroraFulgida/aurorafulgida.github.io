@@ -1,5 +1,6 @@
-# 推荐链接
+[<strong><span style="color: blue;">回到首页</span></strong>](https://aurorafulgida.github.io/)
 
+# 推荐链接
 
 [<strong><span style="color: blue;">中正文教基金會-總統蔣公思想言論總集</span></strong>](http://www.ccfd.org.tw/ccef001/index.php?option=com_content&view=categories&id=103&Itemid=256)
 
