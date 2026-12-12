@@ -28,13 +28,13 @@ url: "https://aurorafulgida.github.io"
 github:
   username: aurorafulgida # change to your GitHub username
 
-twitter:
+# twitter:
   username: twitter_username # change to your Twitter username
 
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: your_full_name
+  name: 白梃
   email: litdawn765p@outlook.com # change to your email address
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
