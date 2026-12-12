@@ -1,12 +1,12 @@
 # 主页 Homepage
 
+  
+## [**<font color=blue>西方哲学史笔记<font color=blue>**](Philosophy/)
 
-## [<font color=red> **西方哲学史笔记**](Philosophy/)
+## [**<font color=blue>时评政论<font color=blue>**](Politics/)
 
-## [**时评政论**](Politics/)
-
-## [**ACG评论**](null/)
+## [**<font color=blue>ACG评论<font color=blue>**](null/)
 
 ## 精选文章
 
-## [**推荐链接**](Links/)
+## [**<font color=blue>推荐链接<font color=blue>**](Links/)
